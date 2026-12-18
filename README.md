@@ -38,7 +38,7 @@ git clone https://github.com/24f2001460/rag-study-assistant.git
 cd rag-study-assistant
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-cp .env.example .env        # optional: add LLM_API_KEY here
+cp .env.example .env        # Windows: copy .env.example .env  (then add LLM_API_KEY, optional)
 uvicorn app.main:app --reload
 ```
 
@@ -60,11 +60,13 @@ EMBEDDER=sentence-transformers uvicorn app.main:app
 
 ## Settings
 
+Set these in a `.env` file in the project folder (it is loaded automatically) or as environment variables.
+
 | Variable | Default | What it does |
 |---|---|---|
-| `LLM_API_KEY` | empty | Key for the chat API. Empty means no LLM: answers are quoted from sources. |
+| `LLM_API_KEY` | empty | Key for the chat API (free Groq key: console.groq.com/keys). Empty means no LLM: answers are quoted from sources. |
 | `LLM_BASE_URL` | `https://api.groq.com/openai/v1` | Any OpenAI-compatible endpoint, e.g. `http://localhost:11434/v1` for Ollama |
-| `LLM_MODEL` | `llama-3.1-8b-instant` | Model name for that endpoint |
+| `LLM_MODEL` | `openai/gpt-oss-20b` | Model name for that endpoint (see Groq's current model list) |
 | `EMBEDDER` | `hashing` | `hashing` or `sentence-transformers` |
 | `CHUNK_SIZE` / `CHUNK_OVERLAP` | `800` / `150` | Chunk length and overlap in characters |
 | `TOP_K` | `4` | Chunks sent to the LLM per question |
