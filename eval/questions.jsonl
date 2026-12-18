@@ -1,0 +1,12 @@
+{"question": "What does Adam combine?", "source": "optimizers.md"}
+{"question": "Why can AdaGrad stop learning?", "source": "optimizers.md"}
+{"question": "What is learning rate warmup?", "source": "optimizers.md"}
+{"question": "How does Nesterov momentum compute the gradient?", "source": "optimizers.md"}
+{"question": "What is the difference between RACC and CACC?", "source": "logic_coverage.md"}
+{"question": "How many tests does multiple condition coverage need?", "source": "logic_coverage.md"}
+{"question": "Does clause coverage imply predicate coverage?", "source": "logic_coverage.md"}
+{"question": "What is MC/DC used for?", "source": "logic_coverage.md"}
+{"question": "Which HTTP methods are idempotent?", "source": "rest_apis.md"}
+{"question": "When should an API return 422?", "source": "rest_apis.md"}
+{"question": "What is design-first API development?", "source": "rest_apis.md"}
+{"question": "Why can a HEAD request get a 405 error?", "source": "rest_apis.md"}

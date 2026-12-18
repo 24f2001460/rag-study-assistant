@@ -1,0 +1,3 @@
+# Optional: semantic embeddings. Pulls in PyTorch (large download).
+# Then run with EMBEDDER=sentence-transformers
+sentence-transformers>=3.0
